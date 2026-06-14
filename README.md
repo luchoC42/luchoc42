@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Luis 👋
 
-<!--
-**luchoC42/luchoc42** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software engineer turned aspiring accountant, currently an undergraduate student at Baruch College pursuing a degree in Accountancy. My background combines technology, analytics, and business, allowing me to approach problems from both technical and financial perspectives.
 
-Here are some ideas to get you started:
+Before transitioning into accounting, I spent time building frontend and full-stack applications, developing skills in software engineering, data analysis, and problem-solving. Some of my earlier projects can be found on my previous GitHub account: **@luisc8487**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Outside of academics and technology, I enjoy staying active at the gym, spending quality time with family and friends, and playing soccer.
+
+## Current Focus
+
+- 📚 Studying Accountancy at Baruch College
+- 📊 Exploring Accounting Analytics, Bookkeeping, and Financial Analysis
+- 💻 Building software projects and sharpening my development skills
+- 🚀 Combining technology and accounting to create data-driven solutions
+
+## Previous GitHub
+
+🔗 Previous account: **@luisc8487**
