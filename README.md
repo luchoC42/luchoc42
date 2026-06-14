@@ -1,4 +1,4 @@
-# Hi, I'm Luis 👋
+# Hi, I'm Luis F. Cordero 👋
 
 I'm a software engineer turned aspiring accountant, currently an undergraduate student at Baruch College pursuing a degree in Accountancy. My background combines technology, analytics, and business, allowing me to approach problems from both technical and financial perspectives.
 
